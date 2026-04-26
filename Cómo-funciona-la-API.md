@@ -201,9 +201,3 @@ La especificación detallada de cada recurso está separada en páginas distinta
 - página **Validaciones y errores**: reglas de validación y respuestas de error más habituales
 
 ---
-
-## Resumen
-
-La API del proyecto permite gestionar de forma completa equipos y jugadores, aplicando validaciones y manteniendo la relación entre ambas entidades.
-
-Además, se ha añadido una funcionalidad específica para trabajar con imágenes de equipos mediante URL.
