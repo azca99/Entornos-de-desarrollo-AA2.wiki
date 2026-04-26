@@ -212,38 +212,6 @@ Para resolver eso, el mensaje se guarda temporalmente y se muestra cuando se car
 
 Ese cambio fue importante para que el usuario sí llegue a ver correctamente la confirmación.
 
-## Qué decisiones se han tomado y por qué
-
-Durante el desarrollo se han tomado algunas decisiones para mantener la aplicación sencilla y funcional.
-
-### Separar frontend y backend
-
-Esto permite trabajar de forma más clara:
-
-- el frontend se ocupa de la interfaz
-- el backend se ocupa de la lógica y los datos
-
-### Usar SQLite
-
-Se eligió porque es ligera, fácil de usar en un proyecto pequeño y suficiente para este tipo de práctica.
-
-### Usar express-validator
-
-Se añadió para mejorar la validación en backend y cumplir el requisito de validar correctamente antes de guardar datos.
-
-### Usar URL para imágenes en lugar de subida de archivos
-
-Se eligió porque era una solución mucho más sencilla y segura para esta aplicación, evitando añadir demasiada complejidad.
-
-### Mantener una estructura simple
-
-En general se ha intentado no complicar la aplicación más de lo necesario, pero sí dejar separadas las partes principales:
-
-- rutas
-- controladores
-- servicios
-- validaciones
-- utilidades de frontend
 
 
 <img width="1774" height="407" alt="wiki_flujo_basic" src="https://github.com/user-attachments/assets/192faa7c-a19b-4d13-8f95-0956edc1b518" />
