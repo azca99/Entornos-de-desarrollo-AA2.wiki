@@ -246,4 +246,4 @@ En general se ha intentado no complicar la aplicación más de lo necesario, per
 - utilidades de frontend
 
 
-<img width="1774" height="887" alt="wiki_flujo_basic" src="https://github.com/user-attachments/assets/192faa7c-a19b-4d13-8f95-0956edc1b518" />
+<img width="1774" height="407" alt="wiki_flujo_basic" src="https://github.com/user-attachments/assets/192faa7c-a19b-4d13-8f95-0956edc1b518" />
