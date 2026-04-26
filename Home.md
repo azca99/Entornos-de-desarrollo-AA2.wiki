@@ -1,6 +1,8 @@
 # Home
 
-1. ¿Qué es este proyecto? [## ¿Qué es este proyecto?]
+Imagen logo ---
+
+1. ¿Qué es este proyecto?
 2. ¿Para qué sirve?
 3. ¿Qué problema intenta resolver?
 4. ¿Cómo está organizada la aplicación?
@@ -137,11 +139,4 @@ Esto permite:
 
 ## Imagen recomendada para esta página
 
-Aquí encaja bien una captura del listado principal de equipos, donde se vea:
-
-- la tabla
-- la columna de imagen
-- los botones de editar y eliminar
-- las pestañas superiores de navegación
-
-La idea es que la Home tenga una imagen inicial, igual que en la wiki de referencia, para que visualmente no empiece tan “seca”.
+----
