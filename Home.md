@@ -137,6 +137,5 @@ Esto permite:
 - **Validaciones y errores**
 - **Frontend**
 
-## Imagen recomendada para esta página
 
-----
+<img width="311" height="658" alt="image" src="https://github.com/user-attachments/assets/d3045391-72b9-4eb5-9f67-b9b3cec73a32" />
