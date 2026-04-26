@@ -1,15 +1,15 @@
 # Cómo funciona la aplicación
 
 
-1. Idea general
-2. Partes de la aplicación
-3. Flujo normal de trabajo
-4. Cómo se gestionan los equipos
-5. Cómo se gestionan los jugadores
-6. Cómo se trabaja con imágenes
-7. Cómo funcionan las validaciones
-8. Cómo funcionan los mensajes visuales
-9. Qué decisiones se han tomado y por qué
+1. [Idea general](#idea-general)
+2. [Partes de la aplicación](#partes-de-la-aplicacion)
+3. [Flujo normal de trabajo](#flujo-normal-de-trabajo)
+4. [Cómo se gestionan los equipos](#como-se-gestionan-los-equipos)
+5. [Cómo se gestionan los jugadores](#como-se-gestionan-los-jugadores)
+6. [Cómo se trabaja con imágenes](#como-se-trabaja-con-imagenes)
+7. [Cómo funcionan las validaciones](#como-funcionan-las-validaciones)
+8. [Cómo funcionan los mensajes visuales](#como-funcionan-los-mensajes-visuales)
+9. [Qué decisiones se han tomado y por qué](#que-decisiones-se-han-tomado-y-por-que)
 
 ## Idea general
 
