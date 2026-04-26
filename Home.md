@@ -3,13 +3,13 @@
 <img width="450" height="300" alt="logo_home" src="https://github.com/user-attachments/assets/eaef4a79-8eaf-47c9-91d7-737b56bd3bf7" />
 
 
-1. [¿Qué es este proyecto?](¿Qué-es-este-proyecto?)
-2. [¿Para qué sirve?](¿Para-qué-sirve)
-3. [¿Qué problema intenta resolver?](¿Qué-problema-intenta-resolver?)
-4. [¿Cómo está organizada la aplicación?](¿Cómo-está-organizada-la-aplicación?)
-5. [¿Cómo funciona de forma general?](¿Cómo-funciona-de-forma-general?)
-6. [¿Qué partes se han añadido como ampliación?](¿Qué-partes-se-han-añadido-como-ampliación?)
-7. [Páginas de esta wiki](Páginas-de-esta-wiki)
+1. [¿Qué es este proyecto?](#¿Qué-es-este-proyecto?)
+2. [¿Para qué sirve?](#¿Para-qué-sirve)
+3. [¿Qué problema intenta resolver?](#¿Qué-problema-intenta-resolver?)
+4. [¿Cómo está organizada la aplicación?](#¿Cómo-está-organizada-la-aplicación?)
+5. [¿Cómo funciona de forma general?](#¿Cómo-funciona-de-forma-general?)
+6. [¿Qué partes se han añadido como ampliación?](#¿Qué-partes-se-han-añadido-como-ampliación?)
+7. [Páginas de esta wiki](#Páginas-de-esta-wiki)
 
 ## ¿Qué es este proyecto?
 
