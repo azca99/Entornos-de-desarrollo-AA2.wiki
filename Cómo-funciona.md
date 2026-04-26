@@ -75,7 +75,7 @@ De forma general, la aplicación funciona así:
 
 ## Ejemplo sencillo: cargar el listado de equipos
 
-Cuando se abre la pantalla principal de equipos, el frontend hace una petición 'GET /teams'.
+Cuando se abre la pantalla principal de equipos, el frontend hace una petición `GET /teams`.
 
 El backend responde con todos los equipos guardados en la base de datos.
 
@@ -98,7 +98,7 @@ Cuando el usuario va a la pantalla de nuevo equipo, rellena un formulario con es
 
 Antes de enviar nada, el frontend hace algunas comprobaciones básicas, por ejemplo si faltan campos o si la URL de la imagen no parece válida.
 
-Si todo está bien, se envía una petición 'POST /teams' al backend.
+Si todo está bien, se envía una petición `POST /teams` al backend.
 
 El backend vuelve a validar los datos. Si son correctos, guarda el equipo en la base de datos y responde con un mensaje de confirmación.
 
@@ -181,7 +181,7 @@ Esto evita enviar peticiones incorrectas cuando el error se puede detectar antes
 
 ### Validación en backend
 
-Además de lo anterior, el backend vuelve a validar los datos usando 'express-validator'.
+Además de lo anterior, el backend vuelve a validar los datos usando `express-validator`.
 
 Esto se hace para que la API siga siendo segura aunque alguien no use el frontend y mande peticiones directamente.
 
