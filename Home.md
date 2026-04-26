@@ -132,7 +132,7 @@ Esto permite:
 
 ## Páginas de esta wiki
 
-- [**Cómo funciona la app**] (Cómo funciona la app)
+- [Cómo funciona la app] (Cómo funciona la app)
 - **Cómo funciona la API**
 - **Equipos**
 - **Jugadores**
