@@ -3,15 +3,17 @@
 <img width="450" height="300" alt="logo_home" src="https://github.com/user-attachments/assets/eaef4a79-8eaf-47c9-91d7-737b56bd3bf7" />
 
 
-1. ¿Qué es este proyecto?
-2. ¿Para qué sirve?
-3. ¿Qué problema intenta resolver?
-4. ¿Cómo está organizada la aplicación?
-5. ¿Cómo funciona de forma general?
-6. ¿Qué partes se han añadido como ampliación?
-7. Páginas de esta wiki
+1. [¿Qué es este proyecto?](¿Qué-es-este-proyecto?)
+2. [¿Para qué sirve?](¿Para-qué-sirve)
+3. [¿Qué problema intenta resolver?](¿Qué-problema-intenta-resolver?)
+4. [¿Cómo está organizada la aplicación?](¿Cómo-está-organizada-la-aplicación?)
+5. [¿Cómo funciona de forma general?](¿Cómo-funciona-de-forma-general?)
+6. [¿Qué partes se han añadido como ampliación?](¿Qué-partes-se-han-añadido-como-ampliación?)
+7. [Páginas de esta wiki](Páginas-de-esta-wiki)
 
 ## ¿Qué es este proyecto?
+
+<img width="311" height="658" alt="image" src="https://github.com/user-attachments/assets/d3045391-72b9-4eb5-9f67-b9b3cec73a32" />
 
 Este proyecto es una aplicación web sencilla para gestionar equipos deportivos y jugadores.
 
@@ -137,6 +139,3 @@ Esto permite:
 - [Equipos](Equipos)
 - [Jugadores](Jugadores)
 - [Validaciones y errores](Validaciones-y-errores)
-
-
-<img width="311" height="658" alt="image" src="https://github.com/user-attachments/assets/d3045391-72b9-4eb5-9f67-b9b3cec73a32" />
