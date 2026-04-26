@@ -196,8 +196,8 @@ En ese caso, la API devuelve un error indicando el motivo.
 
 La especificación detallada de cada recurso está separada en páginas distintas para que sea más fácil de consultar.
 
-- página **Equipos**: documentación específica de las rutas de equipos
-- página **Jugadores**: documentación específica de las rutas de jugadores
-- página **Validaciones y errores**: reglas de validación y respuestas de error más habituales
+- [**Equipos**](equipos): documentación específica de las rutas de equipos
+- [**Jugadores**](jugadores): documentación específica de las rutas de jugadores
+- [**Validaciones y errores**](validaciones-y-errores): reglas de validación y respuestas de error más habituales
 
 ---
