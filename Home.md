@@ -2,6 +2,7 @@
 
 <img width="450" height="300" alt="logo_home" src="https://github.com/user-attachments/assets/eaef4a79-8eaf-47c9-91d7-737b56bd3bf7" />
 
+
 1. ¿Qué es este proyecto?
 2. ¿Para qué sirve?
 3. ¿Qué problema intenta resolver?
