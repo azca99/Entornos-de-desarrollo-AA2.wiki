@@ -272,12 +272,4 @@ DELETE /players/:id
 
 ---
 
-## Imagen recomendada para esta página
-
-Aquí encaja bien una captura de la pantalla de jugadores donde se vea:
-
-- el listado de jugadores
-- el equipo asociado a cada jugador
-- los botones de editar y eliminar
-
-También puede quedar bien una captura del formulario de alta o modificación de jugador, para que se vea claramente el campo del equipo.
+<img width="1360" height="521" alt="image" src="https://github.com/user-attachments/assets/534d527d-f1b5-4bc1-b871-862b04e99725" />
