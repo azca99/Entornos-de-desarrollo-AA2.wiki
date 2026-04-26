@@ -313,4 +313,4 @@ DELETE /teams/:id/image
 
 ---
 
-<img width="1346" height="851" alt="image" src="https://github.com/user-attachments/assets/c2240b44-e301-4055-b3be-7ef208e33f54" />
+<img width="1346" height="551" alt="image" src="https://github.com/user-attachments/assets/c2240b44-e301-4055-b3be-7ef208e33f54" />
