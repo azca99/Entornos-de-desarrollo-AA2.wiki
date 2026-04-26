@@ -133,10 +133,10 @@ Esto permite:
 ## Páginas de esta wiki
 
 - [Cómo funciona la app](Cómo-funciona-la-app)
-- **Cómo funciona la API**
-- **Equipos**
-- **Jugadores**
-- **Validaciones y errores**
+- [Cómo funciona la API](Cómo-funciona-la-API)
+- [Equipos](Equipos)
+- [Jugadores](Jugadores)
+- [Validaciones y errores](Validaciones-y-errores)
 
 
 <img width="311" height="658" alt="image" src="https://github.com/user-attachments/assets/d3045391-72b9-4eb5-9f67-b9b3cec73a32" />
