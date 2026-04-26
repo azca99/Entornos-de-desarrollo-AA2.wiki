@@ -1,6 +1,5 @@
 # Cómo funciona la aplicación
 
-![Esquema general de funcionamiento](poner-aquí-un-esquema-simple-con-frontend-backend-base-de-datos)
 
 1. Idea general
 2. Partes de la aplicación
