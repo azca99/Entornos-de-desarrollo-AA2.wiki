@@ -2,14 +2,14 @@
 
 
 1. [Idea general](#idea-general)
-2. [Partes de la aplicación](#partes-de-la-aplicacion)
+2. [Partes de la aplicación](#partes-de-la-aplicación)
 3. [Flujo normal de trabajo](#flujo-normal-de-trabajo)
-4. [Cómo se gestionan los equipos](#como-se-gestionan-los-equipos)
-5. [Cómo se gestionan los jugadores](#como-se-gestionan-los-jugadores)
-6. [Cómo se trabaja con imágenes](#como-se-trabaja-con-imagenes)
-7. [Cómo funcionan las validaciones](#como-funcionan-las-validaciones)
-8. [Cómo funcionan los mensajes visuales](#como-funcionan-los-mensajes-visuales)
-9. [Qué decisiones se han tomado y por qué](#que-decisiones-se-han-tomado-y-por-que)
+4. [Cómo se gestionan los equipos](#cómo-se-gestionan-los-equipos)
+5. [Cómo se gestionan los jugadores](#cómo-se-gestionan-los-jugadores)
+6. [Cómo se trabaja con imágenes](#cómo-se-trabaja-con-imágenes)
+7. [Cómo funcionan las validaciones](#cómo-funcionan-las-validaciones)
+8. [Cómo funcionan los mensajes visuales](#cómo-funcionan-los-mensajes-visuales)
+9. [Qué decisiones se han tomado y por qué](#qué-decisiones-se-han-tomado-y-por-qué)
 
 ## Idea general
 
