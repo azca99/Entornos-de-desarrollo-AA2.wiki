@@ -313,12 +313,4 @@ DELETE /teams/:id/image
 
 ---
 
-## Imagen recomendada para esta página
-
-Aquí encaja bien una captura del listado principal de equipos donde se vea:
-
-- la tabla
-- la columna de imagen o escudo
-- los botones de editar y eliminar
-
-También puede encajar una captura del formulario de crear o modificar equipo con el campo `image_url`, para dejar claro cómo se trabaja la parte de imágenes desde el frontend.
+<img width="1346" height="851" alt="image" src="https://github.com/user-attachments/assets/c2240b44-e301-4055-b3be-7ef208e33f54" />
